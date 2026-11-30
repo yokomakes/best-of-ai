@@ -57,6 +57,7 @@ This repository serves as your go-to guide for **AI tools that are actively main
 - [**Magnific AI**](https://magnific.ai/) – Image upscaler and detail enhancer.  
 - [**Kaiber**](https://kaiber.ai/) – AI animation and music video creation tool.
 - [**Animated Drawings**](https://sketch.metademolab.com/canvas) – Animating children's drawings of characters.
+- [**Doodle to Art**](https://doodletoart.site/) – One free original per signed-in account. Render a hand-drawn sketch in a selected style. Additional images use prepaid credits.
 
 ---
 
