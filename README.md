@@ -39,6 +39,7 @@ This repository serves as your go-to guide for **AI tools that are actively main
 - [**Perplexity Pro**](https://www.perplexity.ai/) – AI-enhanced search engine offering real-time answers with citations.  
 - [**Mistral Large**](https://mistral.ai/) – Powerful open-weight European LLM excelling in reasoning and coding.  
 - [**Pi (Inflection AI)**](https://pi.ai/) – Empathetic conversational AI designed for “personal intelligence.”  
+- [**ReMynd**](https://remyndai.com) – macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [**You.com**](https://you.com/) – Enterprise AI platform offering search, chat, and productivity tools.  
 - [**Quora Poe**](https://poe.com/) – Unified access to multiple AI models from one interface.
 - [**Qwen AI**](https://chat.qwen.ai/) – Qwen AI is a free chat-based AI platform that offers generous token limits.
